@@ -845,5 +845,16 @@
     "lb_min": 65.0,
     "lph": 270,
     "date": "2026-11-29"
+  },
+  {
+    "build_name": "650 HP 6-Cylinder Inline/V6 Turbo on E85 Ethanol Flex-Fuel",
+    "slug": "650-hp-6-cylinder-inlinev6-turbo-on-e85-ethanol-flex-fuel-injector-turbo-pump-calculator",
+    "title": "650 HP 6-Cylinder Inline/V6 Turbo on E85 Ethanol Flex-Fuel Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)",
+    "description": "Calculate exact fuel injector size (1,020 cc/min / 97 lb/hr @ 80% IDC), turbocharger airflow (65.0 lb/min / 930 CFM @ 2.36 PR), and 350 LPH fuel pump for 650 HP 6-Cylinder Inline/V6 Turbo on E85 Ethanol Flex-Fuel.",
+    "cc": 1020,
+    "lb_hr": 97,
+    "lb_min": 65.0,
+    "lph": 350,
+    "date": "2026-11-29"
   }
 ]
