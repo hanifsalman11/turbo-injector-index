@@ -867,5 +867,27 @@
     "lb_min": 75.0,
     "lph": 310,
     "date": "2026-11-30"
+  },
+  {
+    "build_name": "Turbo 6.0 Ls",
+    "slug": "turbo-60-ls-injector-turbo-pump-calculator",
+    "title": "Turbo 6.0 Ls Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)",
+    "description": "Calculate exact fuel injector size (690 cc/min / 66 lb/hr @ 80% IDC), turbocharger airflow (60.0 lb/min / 860 CFM @ 2.22 PR), and 310 LPH fuel pump for Turbo 6.0 Ls.",
+    "cc": 690,
+    "lb_hr": 66,
+    "lb_min": 60.0,
+    "lph": 310,
+    "date": "2026-12-01"
+  },
+  {
+    "build_name": "750 HP 6-Cylinder Inline/V6 Turbo on E85 Ethanol Flex-Fuel",
+    "slug": "750-hp-6-cylinder-inlinev6-turbo-on-e85-ethanol-flex-fuel-injector-turbo-pump-calculator",
+    "title": "750 HP 6-Cylinder Inline/V6 Turbo on E85 Ethanol Flex-Fuel Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)",
+    "description": "Calculate exact fuel injector size (1,180 cc/min / 112 lb/hr @ 80% IDC), turbocharger airflow (75.0 lb/min / 1,070 CFM @ 2.36 PR), and 400 LPH fuel pump for 750 HP 6-Cylinder Inline/V6 Turbo on E85 Ethanol Flex-Fuel.",
+    "cc": 1180,
+    "lb_hr": 112,
+    "lb_min": 75.0,
+    "lph": 400,
+    "date": "2026-12-01"
   }
 ]
