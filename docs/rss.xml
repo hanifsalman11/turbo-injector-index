@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/turbo-injector-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>1000 HP 6-Cylinder Inline/V6 Turbo on 93 Octane Pump Gas Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/turbo-injector-index/1000-hp-6-cylinder-inlinev6-turbo-on-93-octane-pump-gas-injector-turbo-pump-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/turbo-injector-index/1000-hp-6-cylinder-inlinev6-turbo-on-93-octane-pump-gas-injector-turbo-pump-calculator.html</guid>
+      <description>Calculate exact fuel injector size (1,210 cc/min / 115 lb/hr @ 80% IDC), turbocharger airflow (100.0 lb/min / 1,430 CFM @ 1.95 PR), and 410 LPH fuel pump for 1000 HP 6-Cylinder Inline/V6 Turbo on 93 Octane Pump Gas.</description>
+    </item>
+    <item>
       <title>850 HP 6-Cylinder Inline/V6 Turbo on E85 Ethanol Flex-Fuel Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/turbo-injector-index/850-hp-6-cylinder-inlinev6-turbo-on-e85-ethanol-flex-fuel-injector-turbo-pump-calculator.html</link>
       <guid>https://hanifsalman11.github.io/turbo-injector-index/850-hp-6-cylinder-inlinev6-turbo-on-e85-ethanol-flex-fuel-injector-turbo-pump-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/turbo-injector-index/how-much-hp-will-a-walbro-450-support-injector-turbo-pump-calculator.html</link>
       <guid>https://hanifsalman11.github.io/turbo-injector-index/how-much-hp-will-a-walbro-450-support-injector-turbo-pump-calculator.html</guid>
       <description>Calculate exact fuel injector size (1,030 cc/min / 98 lb/hr @ 80% IDC), turbocharger airflow (45.0 lb/min / 640 CFM @ 2.22 PR), and 230 LPH fuel pump for How Much Hp Will A Walbro 450 Support.</description>
-    </item>
-    <item>
-      <title>Dual Walbro 450 Hp Rating Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/turbo-injector-index/dual-walbro-450-hp-rating-injector-turbo-pump-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/turbo-injector-index/dual-walbro-450-hp-rating-injector-turbo-pump-calculator.html</guid>
-      <description>Calculate exact fuel injector size (1,030 cc/min / 98 lb/hr @ 80% IDC), turbocharger airflow (45.0 lb/min / 640 CFM @ 2.22 PR), and 230 LPH fuel pump for Dual Walbro 450 Hp Rating.</description>
     </item>
   </channel>
 </rss>

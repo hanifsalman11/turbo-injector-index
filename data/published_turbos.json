@@ -911,5 +911,16 @@
     "lb_min": 85.0,
     "lph": 450,
     "date": "2026-12-03"
+  },
+  {
+    "build_name": "1000 HP 6-Cylinder Inline/V6 Turbo on 93 Octane Pump Gas",
+    "slug": "1000-hp-6-cylinder-inlinev6-turbo-on-93-octane-pump-gas-injector-turbo-pump-calculator",
+    "title": "1000 HP 6-Cylinder Inline/V6 Turbo on 93 Octane Pump Gas Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)",
+    "description": "Calculate exact fuel injector size (1,210 cc/min / 115 lb/hr @ 80% IDC), turbocharger airflow (100.0 lb/min / 1,430 CFM @ 1.95 PR), and 410 LPH fuel pump for 1000 HP 6-Cylinder Inline/V6 Turbo on 93 Octane Pump Gas.",
+    "cc": 1210,
+    "lb_hr": 115,
+    "lb_min": 100.0,
+    "lph": 410,
+    "date": "2026-12-04"
   }
 ]
