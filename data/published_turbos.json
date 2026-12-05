@@ -933,5 +933,16 @@
     "lb_min": 100.0,
     "lph": 530,
     "date": "2026-12-04"
+  },
+  {
+    "build_name": "450 HP 8-Cylinder V8 Turbo/Supercharged on 93 Octane Pump Gas",
+    "slug": "450-hp-8-cylinder-v8-turbosupercharged-on-93-octane-pump-gas-injector-turbo-pump-calculator",
+    "title": "450 HP 8-Cylinder V8 Turbo/Supercharged on 93 Octane Pump Gas Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)",
+    "description": "Calculate exact fuel injector size (410 cc/min / 39 lb/hr @ 80% IDC), turbocharger airflow (45.0 lb/min / 640 CFM @ 1.95 PR), and 180 LPH fuel pump for 450 HP 8-Cylinder V8 Turbo/Supercharged on 93 Octane Pump Gas.",
+    "cc": 410,
+    "lb_hr": 39,
+    "lb_min": 45.0,
+    "lph": 180,
+    "date": "2026-12-05"
   }
 ]
