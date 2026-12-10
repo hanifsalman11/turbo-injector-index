@@ -1021,5 +1021,16 @@
     "lb_min": 75.0,
     "lph": 400,
     "date": "2026-12-09"
+  },
+  {
+    "build_name": "850 HP 8-Cylinder V8 Turbo/Supercharged on 93 Octane Pump Gas",
+    "slug": "850-hp-8-cylinder-v8-turbosupercharged-on-93-octane-pump-gas-injector-turbo-pump-calculator",
+    "title": "850 HP 8-Cylinder V8 Turbo/Supercharged on 93 Octane Pump Gas Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)",
+    "description": "Calculate exact fuel injector size (770 cc/min / 73 lb/hr @ 80% IDC), turbocharger airflow (85.0 lb/min / 1,210 CFM @ 1.95 PR), and 350 LPH fuel pump for 850 HP 8-Cylinder V8 Turbo/Supercharged on 93 Octane Pump Gas.",
+    "cc": 770,
+    "lb_hr": 73,
+    "lb_min": 85.0,
+    "lph": 350,
+    "date": "2026-12-10"
   }
 ]
