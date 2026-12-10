@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/turbo-injector-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>850 HP 8-Cylinder V8 Turbo/Supercharged on E85 Ethanol Flex-Fuel Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/turbo-injector-index/850-hp-8-cylinder-v8-turbosupercharged-on-e85-ethanol-flex-fuel-injector-turbo-pump-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/turbo-injector-index/850-hp-8-cylinder-v8-turbosupercharged-on-e85-ethanol-flex-fuel-injector-turbo-pump-calculator.html</guid>
+      <description>Calculate exact fuel injector size (1,010 cc/min / 96 lb/hr @ 80% IDC), turbocharger airflow (85.0 lb/min / 1,210 CFM @ 2.36 PR), and 450 LPH fuel pump for 850 HP 8-Cylinder V8 Turbo/Supercharged on E85 Ethanol Flex-Fuel.</description>
+    </item>
+    <item>
       <title>850 HP 8-Cylinder V8 Turbo/Supercharged on 93 Octane Pump Gas Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/turbo-injector-index/850-hp-8-cylinder-v8-turbosupercharged-on-93-octane-pump-gas-injector-turbo-pump-calculator.html</link>
       <guid>https://hanifsalman11.github.io/turbo-injector-index/850-hp-8-cylinder-v8-turbosupercharged-on-93-octane-pump-gas-injector-turbo-pump-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/turbo-injector-index/750-hp-4-cylinder-turbo-engine-on-93-octane-pump-gas-injector-turbo-pump-calculator.html</link>
       <guid>https://hanifsalman11.github.io/turbo-injector-index/750-hp-4-cylinder-turbo-engine-on-93-octane-pump-gas-injector-turbo-pump-calculator.html</guid>
       <description>Calculate exact fuel injector size (1,350 cc/min / 129 lb/hr @ 80% IDC), turbocharger airflow (75.0 lb/min / 1,070 CFM @ 1.95 PR), and 310 LPH fuel pump for 750 HP 4-Cylinder Turbo Engine on 93 Octane Pump Gas.</description>
-    </item>
-    <item>
-      <title>650 HP 4-Cylinder Turbo Engine on E85 Ethanol Flex-Fuel Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/turbo-injector-index/650-hp-4-cylinder-turbo-engine-on-e85-ethanol-flex-fuel-injector-turbo-pump-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/turbo-injector-index/650-hp-4-cylinder-turbo-engine-on-e85-ethanol-flex-fuel-injector-turbo-pump-calculator.html</guid>
-      <description>Calculate exact fuel injector size (1,530 cc/min / 146 lb/hr @ 80% IDC), turbocharger airflow (65.0 lb/min / 930 CFM @ 2.36 PR), and 350 LPH fuel pump for 650 HP 4-Cylinder Turbo Engine on E85 Ethanol Flex-Fuel.</description>
     </item>
   </channel>
 </rss>
