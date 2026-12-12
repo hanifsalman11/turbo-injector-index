@@ -1054,5 +1054,16 @@
     "lb_min": 100.0,
     "lph": 410,
     "date": "2026-12-11"
+  },
+  {
+    "build_name": "1000 HP 8-Cylinder V8 Turbo/Supercharged on E85 Ethanol Flex-Fuel",
+    "slug": "1000-hp-8-cylinder-v8-turbosupercharged-on-e85-ethanol-flex-fuel-injector-turbo-pump-calculator",
+    "title": "1000 HP 8-Cylinder V8 Turbo/Supercharged on E85 Ethanol Flex-Fuel Injector Size (cc/lb), Turbo CFM & Fuel Pump Calculator (2026)",
+    "description": "Calculate exact fuel injector size (1,180 cc/min / 112 lb/hr @ 80% IDC), turbocharger airflow (100.0 lb/min / 1,430 CFM @ 2.36 PR), and 530 LPH fuel pump for 1000 HP 8-Cylinder V8 Turbo/Supercharged on E85 Ethanol Flex-Fuel.",
+    "cc": 1180,
+    "lb_hr": 112,
+    "lb_min": 100.0,
+    "lph": 530,
+    "date": "2026-12-12"
   }
 ]
